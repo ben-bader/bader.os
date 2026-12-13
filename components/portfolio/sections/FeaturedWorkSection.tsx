@@ -216,13 +216,13 @@ export default function FeaturedWorkSection() {
               </div>
             </article>
           ))}
-          <div className="flex flex-col justify-center items-start gap-10 w-96">
-            <p className="text-md bg-accent text-black w-80">
+          <div className="flex flex-col bg-accent pl-6 justify-center items-start gap-10">
+            <p className="text-md  text-black">
               The full archive also includes smaller web projects and
               experiments.
             </p>
             <Link
-              className="button button-secondary text-accent! group min-h-12 gap-[22px] px-4 text-[.8rem]"
+              className="button border border-black text-black group min-h-12 gap-[22px] px-4 text-[.8rem]"
               href="/projects"
             >
               More projects{" "}
